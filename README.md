@@ -40,3 +40,13 @@ libquadra/
 │   └── demo.c       # Exemplo completo gerando sistemas, cortes e arquivos .obj
 ├── Makefile
 └── README.md
+
+# Clonar o repositório
+git clone [https://github.com/SEU-USUARIO/libquadra.git](https://github.com/SEU-USUARIO/libquadra.git)
+cd libquadra
+
+# Compilar a biblioteca e o exemplo
+make
+
+# Executar a demonstração
+./bin/demo
